@@ -1,0 +1,25 @@
+{
+  "product":[
+  { "id": 1, "name": "Titan Gaming Mouse", "category": "Electronics", "price": 59.99, "image": "https://picsum.photos/seed/p1/300/300" },
+  { "id": 2, "name": "Mechanical Glow Keyboard", "category": "Electronics", "price": 89.00, "image": "https://picsum.photos/seed/p2/300/300" },
+  { "id": 3, "name": "Ergo-Comfort Chair", "category": "Furniture", "price": 299.50, "image": "https://picsum.photos/seed/p3/300/300" },
+  { "id": 4, "name": "Bamboo Desk Organizer", "category": "Office", "price": 24.99, "image": "https://picsum.photos/seed/p4/300/300" },
+  { "id": 5, "name": "Aura Smart Bulb", "category": "Home Decor", "price": 19.00, "image": "https://picsum.photos/seed/p5/300/300" },
+  { "id": 6, "name": "Sonic Noise-Canceling Buds", "category": "Electronics", "price": 120.00, "image": "https://picsum.photos/seed/p6/300/300" },
+  { "id": 7, "name": "Minimalist Wall Clock", "category": "Home Decor", "price": 45.00, "image": "https://picsum.photos/seed/p7/300/300" },
+  { "id": 8, "name": "Velvet Throw Pillow", "category": "Furniture", "price": 32.00, "image": "https://picsum.photos/seed/p8/300/300" },
+  { "id": 9, "name": "Hydro-Flask 32oz", "category": "Fitness", "price": 38.00, "image": "https://picsum.photos/seed/p9/300/300" },
+  { "id": 10, "name": "Ultra-Light Running Shoes", "category": "Apparel", "price": 110.00, "image": "https://picsum.photos/seed/p10/300/300" },
+  { "id": 11, "name": "Canvas Daily Tote", "category": "Apparel", "price": 15.50, "image": "https://picsum.photos/seed/p11/300/300" },
+  { "id": 12, "name": "Precision Chef Knife", "category": "Kitchen", "price": 75.00, "image": "https://picsum.photos/seed/p12/300/300" },
+  { "id": 13, "name": "Modern Glass Kettle", "category": "Kitchen", "price": 42.99, "image": "https://picsum.photos/seed/p13/300/300" },
+  { "id": 14, "name": "Portable Power Bank", "category": "Electronics", "price": 29.00, "image": "https://picsum.photos/seed/p14/300/300" },
+  { "id": 15, "name": "Faux Leather Journal", "category": "Office", "price": 18.00, "image": "https://picsum.photos/seed/p15/300/300" },
+  { "id": 16, "name": "Weighted Yoga Mat", "category": "Fitness", "price": 55.00, "image": "https://picsum.photos/seed/p16/300/300" },
+  { "id": 17, "name": "Adjustable Monitor Stand", "category": "Office", "price": 48.50, "image": "https://picsum.photos/seed/p17/300/300" },
+  { "id": 18, "name": "Ceramic Succulent Pot", "category": "Home Decor", "price": 12.00, "image": "https://picsum.photos/seed/p18/300/300" },
+  { "id": 19, "name": "Vintage Polaroid Camera", "category": "Electronics", "price": 149.00, "image": "https://picsum.photos/seed/p19/300/300" },
+  { "id": 20, "name": "Non-Stick Frying Pan", "category": "Kitchen", "price": 60.00, "image": "https://picsum.photos/seed/p20/300/300" }
+]
+
+}
